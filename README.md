@@ -70,3 +70,5 @@ sudo reboot
 ## Credits
 
 The calibration app is `calibrate.py` from [ukbodypilot/mhs35-trixie](https://github.com/ukbodypilot/mhs35-trixie) (MIT license).
+
+I made this with Claude AI and i tested it at my own device an it worked.
