@@ -2,6 +2,12 @@
 
 A shell script that sets up a 3.5" SPI touchscreen (ILI9486 display, XPT2046/ADS7846 touch) on a Raspberry Pi 5.
 
+<img width="1200" height="1600" alt="RPI-tft" src="https://github.com/user-attachments/assets/7b403cc3-8d70-49fb-83df-408760a3cca1" />
+
+<img width="1200" height="1600" alt="tft" src="https://github.com/user-attachments/assets/b9d17cd0-46f9-4ec3-9759-0768a4182524" />
+
+
+
 ## ⚠️ Warning: this script modifies your operating system
 
 ⚠️ The script runs with root privileges and changes system files. Read it before you run it and use it at your own risk.
